@@ -12,6 +12,9 @@ export const site: SiteConfig = {
     preset: "salon-chic",
   },
 
+  logo: "/images/logo.jpg",
+  showNameWithLogo: false,
+
   hero: {
     eyebrow: "Makeup artist in Brampton",
     headline: "Bridal, event, shoot and holiday makeup",
